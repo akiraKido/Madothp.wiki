@@ -30,4 +30,8 @@ HTMLに変換する為のスクリプトです。`<div>`タグの文章を変換
     <script>
         ParseMarkDownToHTML( "markDown" );
     </script>
+```  
+  
+##こんな感じに使えます
+```HTML
 ```
