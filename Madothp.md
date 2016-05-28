@@ -15,3 +15,18 @@ HTMLに変換する為のスクリプトです。`<div>`タグの文章を変換
     ```
 ```  
 と書くことで、コードブロックに題名をつけることが出来ます。
+
+
+# 使い方
+* MarkDownParser.jsとMarkDownParserStyle.cssをダウンロードしてください。
+* 使用したいHTMLに以下のコードを追加してください。
+```HTML
+    <script type="text/javascript" src="MarkDownParser.js"></script>
+    <link rel="stylesheet" type="text/css" href="MarkDownParsetStyle.css">
+```
+* 最後に、以下のコードをHTMLファイルのどこかに記述してください。ParseMarkDownToHTMLの引数には、マークダウンからHTMLにパースしたい`<div>`のidを渡してください。
+```HTML
+    <script>
+        ParseMarkDownToHTML( "markDown" );
+    </script>
+```
